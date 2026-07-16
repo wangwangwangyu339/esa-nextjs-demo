@@ -1,0 +1,15 @@
+{
+  "name": "esa-nextjs-demo",
+  "installCommand": "npm install",
+  "buildCommand": "next build",
+  "outputDirectory": ".next",
+  "functions": {
+    "app/api/time/route.ts": {
+      "runtime": "edge"
+    }
+  },
+  "assets": {
+    "directory": ".next/static",
+    "baseURL": "/_next/static"
+  }
+}
